@@ -29,9 +29,9 @@ Go [here](http://www.stealthbot.net/forum/index.php?/topic/189-needed-files/)
 Download SSubTmr6.dll, BNCSutil.dll, and MSSCRIPT.OCX  
 
 (from download directory)  
-`cp BNCSutil.dll ~/SB/drive_c/Program\ Files/StealthBot`
-`cp msscript.ocx ~/SB/drive_c/windows/system32`
-`cp SSubTmr6.dll ~/SB/drive_c/windows/system32`
+`cp BNCSutil.dll ~/SB/drive_c/Program\ Files/StealthBot`  
+`cp msscript.ocx ~/SB/drive_c/windows/system32`  
+`cp SSubTmr6.dll ~/SB/drive_c/windows/system32`  
 
 (back to wine console with prefix if changed to copy the files)  
 run  
