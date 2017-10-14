@@ -17,7 +17,7 @@ Insall Visual Basics 6 and other dependencies.
 `sudo apt-get install ttf-mscorefonts-installer`  
 
 # Step 3
-Install StealthBot.
+Install [StealthBot](https://github.com/SlashFap/SlashDiabloOnLinux/blob/master/StealthBot%20v2.6R3.exe).
 
 `wine StealthBot v2.6R3.exe`
 
