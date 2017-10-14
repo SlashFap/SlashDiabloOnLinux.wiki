@@ -24,9 +24,9 @@ Install [StealthBot](https://github.com/SlashFap/SlashDiabloOnLinux/blob/master/
 # Step 4 
 Manual install of other libraries begins here.  
 
-Go [here](http://www.stealthbot.net/forum/index.php?/topic/189-needed-files/)
+Go [here](http://www.stealthbot.net/forum/index.php?/topic/189-needed-files/) or use links below.  
 
-Download SSubTmr6.dll, BNCSutil.dll, and MSSCRIPT.OCX  
+Download [SSubTmr6.dll](https://github.com/SlashFap/SlashDiabloOnLinux/blob/master/SSubTmr6.dll), [BNCSutil.dll](https://github.com/SlashFap/SlashDiabloOnLinux/blob/master/BNCSutil.dll), and [MSSCRIPT.OCX](https://github.com/SlashFap/SlashDiabloOnLinux/blob/master/msscript.ocx)  
 
 (from download directory)  
 `cp BNCSutil.dll ~/SB/drive_c/Program\ Files/StealthBot`  
