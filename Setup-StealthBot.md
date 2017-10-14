@@ -3,8 +3,8 @@ Tested and working on Ubuntu 16.04 LTS and wine 2.0
 # Step 1
 Create a 32 bit wine prefix (or use an old one, I like to keep things separate). I used ~/SB in this example.
 
-export WINEARCH=win32 WINEPREFIX=~/SB
-winecfg
+`export WINEARCH=win32 WINEPREFIX=~/SB`  
+`winecfg`
 
 Close when wine configuration is done.
 
