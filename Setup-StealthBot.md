@@ -42,7 +42,7 @@ Game files
 
 From your D2 install folder, copy Bnclient.dll D2Client.dll and Game.exe in `~/SB/drive_c/Program\ Files/StealthBot/D2XP`
 
-#Step 6
+# Step 6
 Final configuration
 
 Run StealthBot and create the configuration file using Settings > Bot Settings >
