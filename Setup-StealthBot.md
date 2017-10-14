@@ -1,4 +1,4 @@
-Tested and working on Ubuntu 16.04 LTS and wine 2.0
+Tested and working on Ubuntu 16.04 LTS and wine 2.0. I had to use an older version as StealthBot 2.7 does not work on wine. [Credits to Crash3r](http://forum.war2.ru/index.php?topic=2165.15)
 
 # Step 1
 Create a 32 bit wine prefix (or use an old one, I like to keep things separate). I used ~/SB in this example.
