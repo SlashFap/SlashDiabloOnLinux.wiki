@@ -35,7 +35,10 @@ Download [SSubTmr6.dll](https://github.com/SlashFap/SlashDiabloOnLinux/blob/mast
 
 (back to wine console with prefix if changed to copy the files)  
 run  
-`regsvr32 SSubTmr6.dll`
+`regsvr32 SSubTmr6.dll`  
+  
+**Edit**
+After a while I started to have receive an error message `system error &H80004001` on launch. Fix was to run `regsvr32 msscript.ocx`, perhaps this command should be part of the installation as well.  
 
 # Step 5
 Game files
