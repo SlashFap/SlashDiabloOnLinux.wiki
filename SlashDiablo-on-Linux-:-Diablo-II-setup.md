@@ -1,7 +1,7 @@
 # Required
-Wine v2.0 or more  
-Diablo II v1.12 installer found [here](https://drive.google.com/open?id=0B_se9HO5tNEvcm9wS0IwTlFKSUU)  
-Gateway Editor [here](https://drive.google.com/open?id=1QhaN7Di6kZmwvxX0TukzvkL9p8JCvaIG)  
+* Wine v2.0 or more  
+* Diablo II v1.12 installer found [here](https://drive.google.com/open?id=0B_se9HO5tNEvcm9wS0IwTlFKSUU)  
+* Gateway Editor [here](https://drive.google.com/open?id=1QhaN7Di6kZmwvxX0TukzvkL9p8JCvaIG)  
   
 # 1) Configuration  
 Create a wine bottle under 32bit arch (location `~/SlashD` - You can obviously pick another location and change line accordingly)  
@@ -68,6 +68,6 @@ Run glide settings utility
   
 If your are not a german speaker, there is a convenient english/german switch button for you ! Default config is usually just right but you might want to get a few things tweaked. Most notable changes are :  
   
-Settings > Window mode : check this box. It overrides the -w flag in target line but you should keep it since -w fixes weird issues on modern computers. This will allow to toggle fullscreen window mode using alt+enter (dont use the window button or click titlebar it's broken with HD).
-Settings > Windows extra : This allows to resize the window to any custom size using the mouse. It also add a somewhat ugly white border to the game client, but that's the price to be paid to be able to resize in windowed mode.
-Renderer > no gamma : this fixes the color offset on some machines if you feel like you Diablo have gotten extremely bright and light color, this is for you.
+* Settings > Window mode : check this box. It overrides the -w flag in target line but you should keep it since -w fixes weird issues on modern computers. This will allow to toggle fullscreen window mode using alt+enter (dont use the window button or click titlebar it's broken with HD).  
+* Settings > Windows extra : This allows to resize the window to any custom size using the mouse. It also add a somewhat ugly white border to the game client, but that's the price to be paid to be able to resize in windowed mode.  
+*Renderer > no gamma : this fixes the color offset on some machines if you feel like you Diablo have gotten extremely bright and light color, this is for you.
