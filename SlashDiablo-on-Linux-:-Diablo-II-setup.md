@@ -1,5 +1,5 @@
 # Required
-* Wine v2.0 or more  
+* Tested with Wine v2.0, I believe 1.9 or more is required    
 * Diablo II v1.12 installer found [here](https://drive.google.com/open?id=0B_se9HO5tNEvcm9wS0IwTlFKSUU)  
 * Gateway Editor [here](https://drive.google.com/open?id=1QhaN7Di6kZmwvxX0TukzvkL9p8JCvaIG)  
   
