@@ -1,27 +1,31 @@
-Required : Wine v2.0 or more  
+# Required
+Wine v2.0 or more  
+Diablo II v1.12 installer found [here](https://drive.google.com/open?id=0B_se9HO5tNEvcm9wS0IwTlFKSUU)  
+Gateway Editor [here](https://drive.google.com/open?id=1QhaN7Di6kZmwvxX0TukzvkL9p8JCvaIG)  
   
-#1) Configuration  
+# 1) Configuration  
 Create a wine bottle under 32bit arch (location `~/SlashD` - You can obviously pick another location and change line accordingly)  
      export WINEARCH=win32 WINEPREFIX=~/SlashD
      winecfg
 
-#2) Install the game  
+# 2) Install the game  
      cd <path to Installer>  
      wine Installer.exe  
 (same for expansion)  
   
 Note : 26 character keys are required for the 1.12 installer, if you have an older (legit) key, you can redeem it on blizzard's web site [here](https://eu.battle.net/login/en-us/?ref=https://eu.battle.net/account/management/claim-code.html&app=bam&cr=true) and get a shiny new 26 key.  
   
-Get 1.13c patch and Gateway Editor [here](https://drive.google.com/open?id=1QhaN7Di6kZmwvxX0TukzvkL9p8JCvaIG)
+
 
 #2) Patch the game  
      cd <path to LODPatch_113c>  
      wine LODPatch_113c.exe  
 
-Edit gateway
-cd <path to BNGatewayEditor>
-wine BNGatewayEditor.exe
-    Run and add the following(UNDER Diablo2/Diablo2EXP):
+# 3) Edit gateway
+     cd <path to BNGatewayEditor>
+     wine BNGatewayEditor.exe  
+  
+Run and add the following(UNDER Diablo2/Diablo2EXP):
 
     Name: Slash
 
@@ -31,34 +35,39 @@ wine BNGatewayEditor.exe
 
     OK, Click on it and then hit Set to Chosen Gateway or ALT+C
 
-If you play on multiple servers, this seems to break a registry entry in such a way that the realm selector in the game is not properly working anymore. To fix this, run regedit and delete this entry : HKEY_CURRENT_USER>Software>Blizzard Entertainment>Diablo II>BNETIP
+If you play on multiple servers, this seems to break a registry entry in such a way that the realm selector in the game is not properly working anymore. To fix this, run regedit and delete this entry : `HKEY_CURRENT_USER>Software>Blizzard Entertainment>Diablo II>BNETIP`  
 
-
-Test your Installation
-cd ~/SlashD/drive_c/Program\ Files/Diablo\ II/
-wine Game.exe -w
-
+# 4) Test your Installation  
+     cd ~/SlashD/drive_c/Program\ Files/Diablo\ II/
+     wine Game.exe -w
+  
 If everything works properly and you can see mods/chatbots in lobby, congratulations you made it to Slash !
+  
+# Optional  
+  
+## HD installation (Includes latest planqi BH)  
+  
+Download everything that is [here](https://drive.google.com/open?id=1hLbrYs_U7eVcK-bWOom_Lr2_Y839AVba) and copy in your d2 install folder. Run the client once, create game and go to Options > Video and change game resolution to whatever you like. Client will crash the first time that you select a HD resolution but it will carry over next game, so this is only once. The BH in-game graphical interface might not appear where you want it to be, this can be fixed by changing/adding `minimizedX=0` and `minimizedY=0` parameters in UI.ini located in D2 folder.  
+  
+Note : the C++ redistribuables 2013 is no longer needed but windows users might still need to add DEP exceptionb BOTH for Game.exe and Diablo II.exe and restart pc.  
 
-Optional
+## Multibox  
+  
+You may want to have a separate install for HD to run only on your main box and then extra boxes for muling/utility without HD as four boxes in full HD can be very demanding. Anyhow, wherever you want multibox capabilities, simply copy [this](https://drive.google.com/open?id=1pCMMT4HdpkBbXU2mNwGQxFQg2eOEMvGG) to your root D2 directory.  
+  
+## Glide  
+  
+This nice addons allows to resize the client window to whatever you like, allows to play/toggle fullscreen and adds some glitter to the game.  
 
-HD installation (Includes latest planqi BH)
-Download everything that is [here](https://drive.google.com/open?id=1hLbrYs_U7eVcK-bWOom_Lr2_Y839AVba) and copy in your d2 install folder. Run the client once, create game and go to Options > Video and change game resolution to whatever you like. Client will crash the first time that you select a HD resolution but it will carry over next game, so this is only once. The BH in-game graphical interface might not appear where you want it to be, this can be fixed by changing/adding minimizedX and minimizedY parameters in UI.ini located in D2 folder.
-
-Note : the C++ redistribuables 2013 is no longer needed but windows users might still need to add DEP exceptionb BOTH for Game.exe and Diablo II.exe and restart pc. 
-
-Multibox
-You may want to have a separate install for HD to run only on your main box and then extra boxes for muling/utility without HD as four boxes in full HD can be very demanding. Anyhow, wherever you want multibox capabilities, simply copy [this](https://drive.google.com/open?id=1pCMMT4HdpkBbXU2mNwGQxFQg2eOEMvGG) to your root D2 directory.
-
-Glide
-This nice addons allows to resize the client window to whatever you like, allows to play/toggle fullscreen and adds some glitter to the game.
-Download it [here](http://www.svenswrapper.de/gl32ogl14e.zip). Extract the files to your D2 root folder, you will need to overwrite the existing glide3x.dll, at least I needed to or the client would not run properly.
-Run video test (from D2 folder) and set video mode to glide
-wine D2VidTst.exe
-Run glide settings utility
-wine glide-init.exe
-If your are not a german speaker, there is a convenient english/german switch button for you ! Default config is usually just right but you might want to get a few things tweaked. Most notable changes are :
-
+Download it [here](http://www.svenswrapper.de/gl32ogl14e.zip). Extract the files to your D2 root folder, you will need to overwrite the existing glide3x.dll, at least I needed to or the client would not run properly.  
+Run video test (from D2 folder) and set video mode to glide  
+  
+     wine D2VidTst.exe  
+Run glide settings utility  
+     wine glide-init.exe  
+  
+If your are not a german speaker, there is a convenient english/german switch button for you ! Default config is usually just right but you might want to get a few things tweaked. Most notable changes are :  
+  
 Settings > Window mode : check this box. It overrides the -w flag in target line but you should keep it since -w fixes weird issues on modern computers. This will allow to toggle fullscreen window mode using alt+enter (dont use the window button or click titlebar it's broken with HD).
 Settings > Windows extra : This allows to resize the window to any custom size using the mouse. It also add a somewhat ugly white border to the game client, but that's the price to be paid to be able to resize in windowed mode.
 Renderer > no gamma : this fixes the color offset on some machines if you feel like you Diablo have gotten extremely bright and light color, this is for you.
