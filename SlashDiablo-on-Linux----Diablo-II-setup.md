@@ -1,6 +1,7 @@
-Create a wine bottle under 32bit arch (location ~/SlashD - You can obviously pick another location and change line accordingly)
-export WINEARCH=win32 WINEPREFIX=~/SlashD
-winecfg
+Required : Wine v2.0 or more  
+Create a wine bottle under 32bit arch (location `~/SlashD` - You can obviously pick another location and change line accordingly)  
+     export WINEARCH=win32 WINEPREFIX=~/SlashD
+     winecfg
 
 Install the game
 cd <path to Installer>
