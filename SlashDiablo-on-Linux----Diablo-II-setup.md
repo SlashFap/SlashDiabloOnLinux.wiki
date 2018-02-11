@@ -1,20 +1,22 @@
 Required : Wine v2.0 or more  
+  
+#1) Configuration  
 Create a wine bottle under 32bit arch (location `~/SlashD` - You can obviously pick another location and change line accordingly)  
      export WINEARCH=win32 WINEPREFIX=~/SlashD
      winecfg
 
-Install the game
-cd <path to Installer>
-wine Installer.exe
-(same for expansion)
-
-Note : 26 character keys are required for the 1.12 installer, if you have an older (legit) key, you can redeem it on blizzard's web site [here](https://eu.battle.net/login/en-us/?ref=https://eu.battle.net/account/management/claim-code.html&app=bam&cr=true) and get a shiny new 26 key.
-
+#2) Install the game  
+     cd <path to Installer>  
+     wine Installer.exe  
+(same for expansion)  
+  
+Note : 26 character keys are required for the 1.12 installer, if you have an older (legit) key, you can redeem it on blizzard's web site [here](https://eu.battle.net/login/en-us/?ref=https://eu.battle.net/account/management/claim-code.html&app=bam&cr=true) and get a shiny new 26 key.  
+  
 Get 1.13c patch and Gateway Editor [here](https://drive.google.com/open?id=1QhaN7Di6kZmwvxX0TukzvkL9p8JCvaIG)
 
-Patch the game
-cd <path to LODPatch_113c>
-wine LODPatch_113c.exe
+#2) Patch the game  
+     cd <path to LODPatch_113c>  
+     wine LODPatch_113c.exe  
 
 Edit gateway
 cd <path to BNGatewayEditor>
