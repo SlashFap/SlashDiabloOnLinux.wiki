@@ -37,7 +37,7 @@ Run and add the following(UNDER Diablo2/Diablo2EXP):
 
     OK, Click on it and then hit Set to Chosen Gateway or ALT+C
 
-If you play on multiple servers, this seems to break a registry entry in such a way that the realm selector in the game is not properly working anymore. To fix this, run regedit and delete this entry : `HKEY_CURRENT_USER>Software>Blizzard Entertainment>Diablo II>BNETIP`  
+If you play on multiple servers, this seems to break a registry entry in such a way that the realm selector in the game is not properly working anymore. To fix this, run regedit and delete this entry (on wine `wine regedit` opens the GUI) : `HKEY_CURRENT_USER>Software>Blizzard Entertainment>Diablo II>BNETIP`  
 
 # 4) Test your Installation  
      cd ~/SlashD/drive_c/Program\ Files/Diablo\ II/
