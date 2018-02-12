@@ -68,7 +68,7 @@ Run video test (from D2 folder) and set video mode to glide
   
      wine D2VidTst.exe  
 Run glide settings utility  
-      wine glide-init.exe  
+      wine glide-init.exe   
   
 If your are not a german speaker, there is a convenient english/german switch button for you ! Default config is usually just right but you might want to get a few things tweaked. Most notable changes are :  
   
