@@ -51,7 +51,9 @@ Download everything that is [here](https://drive.google.com/open?id=1hLbrYs_U7eV
   
 Note : the C++ redistribuables 2013 is no longer needed but windows users might still need to add DEP exceptionb BOTH for Game.exe and Diablo II.exe and restart pc.  
 
-Note 2 : If for some reason you wish to use v1.13d, you will need to use [this version](https://drive.google.com/open?id=1IPfE9vEwvfdjGeY87Yv6HrtCKnPe5oWi) of D2Win.dll instead.
+Note 2 : If for some reason you wish to use v1.13d, you will need to use [this version](https://drive.google.com/open?id=1IPfE9vEwvfdjGeY87Yv6HrtCKnPe5oWi) of D2Win.dll instead.  
+
+Note 3 : This also works with [PlugY](http://plugy.free.fr/en/index.html). You will need to copy D2MultiRes.mpq into `Mod PlugY` subfolder and run PlugY from that subfolder.
 
 ## Multibox  
   
