@@ -53,7 +53,7 @@ Note : the C++ redistribuables 2013 is no longer needed but windows users might 
 
 Note 2 : If for some reason you wish to use v1.13d, you will need to use [this version](https://drive.google.com/open?id=1IPfE9vEwvfdjGeY87Yv6HrtCKnPe5oWi) of D2Win.dll instead.  
 
-Note 3 : This also works with [PlugY](http://plugy.free.fr/en/index.html). You will need to copy D2MultiRes.mpq into `Mod PlugY` subfolder and run PlugY from that subfolder.
+Note 3 : This also works with [PlugY](http://plugy.free.fr/en/index.html). You will need to copy D2MultiRes.mpq into `Mod PlugY` subfolder and run PlugY.exe from that subfolder.
 
 ## Multibox  
   
