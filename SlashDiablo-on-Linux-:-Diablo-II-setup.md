@@ -18,6 +18,7 @@ Note : 26 character keys are required for the 1.12 installer, if you have an old
 
 
 #2) Patch the game  
+
      cd <path to LODPatch_113c>  
      wine LODPatch_113c.exe  
 
