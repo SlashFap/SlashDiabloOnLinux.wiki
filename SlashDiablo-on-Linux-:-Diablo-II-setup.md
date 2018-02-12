@@ -80,4 +80,8 @@ If your are not a german speaker, there is a convenient english/german switch bu
   
 * Settings > Window mode : check this box. It overrides the -w flag in target line but you should keep it since -w fixes weird issues on modern computers. This will allow to toggle fullscreen window mode using alt+enter (dont use the window button or click titlebar it's broken with HD).  
 * Settings > Windows extra : This allows to resize the window to any custom size using the mouse. It also add a somewhat ugly white border to the game client, but that's the price to be paid to be able to resize in windowed mode.  
-* Renderer > no gamma : this fixes the color offset on some machines if you feel like you Diablo have gotten extremely bright and light color, this is for you.
+* Renderer > no gamma : this fixes the color offset on some machines if you feel like you Diablo have gotten extremely bright and light color, this is for you.  
+  
+Once you are done configuring glide, click the exit button and you are ready to play. It may be required to add the `-3dfx` flag to the target line
+
+     wine Game.exe -w -3dfx  
