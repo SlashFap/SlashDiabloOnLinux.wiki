@@ -47,9 +47,9 @@ If everything works properly and you can see mods/chatbots in lobby, congratulat
   
 ## HD installation (Includes latest planqi BH)  
   
-Download everything that is [here](https://drive.google.com/open?id=1hLbrYs_U7eVcK-bWOom_Lr2_Y839AVba) and copy in your d2 install folder. Run the client once, create game and go to Options > Video and change game resolution to whatever you like. Client will crash the first time that you select a HD resolution but it will carry over next game, so this is only once. The BH in-game graphical interface might not appear where you want it to be, this can be fixed by changing/adding `minimizedX=0` and `minimizedY=0` parameters in UI.ini located in D2 folder.  
+Download everything that is [here](https://drive.google.com/open?id=1hLbrYs_U7eVcK-bWOom_Lr2_Y839AVba) and copy in your d2 install folder. Run the client once, create game and go to Options > Video and change game resolution to whatever you like. Client will likely crash the first time that you select a HD resolution but it will carry over next game, so this is only once. The BH in-game graphical interface might not appear where you want it to be, this can be fixed by changing/adding `minimizedX=0` and `minimizedY=0` parameters in UI.ini located in D2 folder.  
   
-Note : the C++ redistribuables 2013 is no longer needed but windows users might still need to add DEP exceptionb BOTH for Game.exe and Diablo II.exe and restart pc.  
+Note : the C++ redistribuables 2013 is no longer needed but windows users might still need to add DEP exceptions BOTH for Game.exe and Diablo II.exe and restart pc.  
 
 Note 2 : If for some reason you wish to use v1.13d, you will need to use [this version](https://drive.google.com/open?id=1IPfE9vEwvfdjGeY87Yv6HrtCKnPe5oWi) of D2Win.dll instead.  
 
