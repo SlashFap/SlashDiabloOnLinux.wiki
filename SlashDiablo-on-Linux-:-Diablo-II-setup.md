@@ -51,6 +51,8 @@ Download everything that is [here](https://drive.google.com/open?id=1hLbrYs_U7eV
   
 Note : the C++ redistribuables 2013 is no longer needed but windows users might still need to add DEP exceptionb BOTH for Game.exe and Diablo II.exe and restart pc.  
 
+Note 2 : If for some reason you wish to use v1.13d, you will need to use [this version](https://drive.google.com/open?id=1IPfE9vEwvfdjGeY87Yv6HrtCKnPe5oWi) of D2Win.dll instead.
+
 ## Multibox  
   
 You may want to have a separate install for HD to run only on your main box and then extra boxes for muling/utility without HD as four boxes in full HD can be very demanding. Anyhow, wherever you want multibox capabilities, simply copy [this](https://drive.google.com/open?id=1pCMMT4HdpkBbXU2mNwGQxFQg2eOEMvGG) to your root D2 directory.  
