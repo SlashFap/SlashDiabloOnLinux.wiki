@@ -12,7 +12,7 @@ Close when wine configuration is done.
 Insall Visual Basics 6 and other dependencies.
 
 `winetricks vb6run`  
-`wintetricks msxml6`  
+`winetricks msxml6`  
 (and if Microsoft Core Fonts is not installed)  
 `sudo apt-get install ttf-mscorefonts-installer`  
 
