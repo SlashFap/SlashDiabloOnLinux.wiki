@@ -1,1 +1,1 @@
-![Diablo on Linux](https://imgur.com/gallery/tbpPRjh)
+[https://imgur.com/gallery/tbpPRjh](Diablo on Linux)
