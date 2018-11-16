@@ -85,3 +85,7 @@ If your are not a german speaker, there is a convenient english/german switch bu
 Once you are done configuring glide, click the exit button and you are ready to play. It may be required to add the `-3dfx` flag to the target line
 
      wine Game.exe -w -3dfx  
+
+
+
+[https://imgur.com/gallery/tbpPRjh](Preview)
