@@ -88,4 +88,4 @@ Once you are done configuring glide, click the exit button and you are ready to 
 
 
 
-[https://imgur.com/gallery/tbpPRjh](Preview)
+[Preview](https://imgur.com/gallery/tbpPRjh)
