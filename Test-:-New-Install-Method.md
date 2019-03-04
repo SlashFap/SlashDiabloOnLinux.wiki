@@ -3,8 +3,8 @@ This method uses a pre-installed 1.13c game client already configured to connect
 **Installation Steps**  
 - Prerequisite : Linux OS of your choice. Recent [Wine](https://www.winehq.org/) installation. Sudo (for link script)  
 - Download the [archived wine bottle](https://drive.google.com/open?id=13JR0G_m8ZHeNF2OPJCALh0qtpBWexY8r)  
-- Extract to home folder  
-tar -zxf Slash.tar.gz
+- Move to home folder and extract  
+`tar -zxf Slash.tar.gz`
 - From terminal : Execute configure and link scripts  
 `./Slash/scripts/configure.sh`  
 `./Slash/scripts/link.sh `  
