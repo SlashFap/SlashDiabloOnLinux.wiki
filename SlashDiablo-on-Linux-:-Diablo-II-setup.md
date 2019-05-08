@@ -49,13 +49,13 @@ If everything works properly and you can see mods/chatbots in lobby, congratulat
   
 ## HD installation (Includes latest planqi BH maphack)  
   
-Download everything that is [here](https://drive.google.com/open?id=1hLbrYs_U7eVcK-bWOom_Lr2_Y839AVba) and copy in your d2 install folder. Run the client once, create game and go to Options > Video and change game resolution to whatever you like. Client will likely crash the first time that you select a HD resolution but it will carry over next game, so this is only once. The BH in-game graphical interface might not appear where you want it to be, this can be fixed by changing/adding `minimizedX=0` and `minimizedY=0` parameters in UI.ini located in D2 folder.  
+Download everything that is [here](https://drive.google.com/open?id=1hLbrYs_U7eVcK-bWOom_Lr2_Y839AVba) and copy in your d2 install folder (note, the BH 1.9.2 is not working for me, clicks are borked. If it does that for you, [get 1.9.1 instead](https://github.com/planqi/slashdiablo-maphack/releases/tag/1.9.1)). Run the client once, create game and go to Options > Video and change game resolution to whatever you like. Client will likely crash the first time that you select a HD resolution but it will carry over next game, so this is only once. The BH in-game graphical interface might not appear where you want it to be, this can be fixed by changing/adding `minimizedX=0` and `minimizedY=0` parameters in UI.ini located in D2 folder.  
 
 This HD mod is based on a modified D2Win.dll that loads D2Template.dll which in turn tells the game to load the HD files as well as the BH maphack. If you want to disable either or all, simply restore the initial D2Win.dll or rename/remove either D2HD.dll (disabling HD) or BH.dll (disabling maphack), or D2Template.dll so it will stop doing it's job. If you wish to use a different maphack, you will have to use this trick as planqi BH is the only BH version that can be injected with D2Template with full functionality. You would then inject maphack using old fashion method involving injector.exe (and likely tabbed diablo).  
   
 Note : the C++ redistribuables 2013 is no longer needed but windows users might still need to add DEP exceptions BOTH for Game.exe and Diablo II.exe and restart pc.  
 
-Note 2 : If for some reason you wish to use v1.13d, you will need to use [this version](https://drive.google.com/open?id=1IPfE9vEwvfdjGeY87Yv6HrtCKnPe5oWi) of D2Win.dll instead.  
+Note 2 : If for some reason you wish to use v1.13d, you will need to use [this version](https://drive.google.com/open?id=1IPfE9vEwvfdjGeY87Yv6HrtCKnPe5oWi) of D2Win.dll instead. **Edit** v1.13d is broken on latest versions of the maphack.  
 
 Note 3 : This also works with [PlugY](http://plugy.free.fr/en/index.html). You will need to copy D2MultiRes.mpq into `Mod PlugY` subfolder and run PlugY.exe from that subfolder.
 
